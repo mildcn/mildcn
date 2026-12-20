@@ -1,0 +1,11 @@
+{
+  "name": "mildcn",
+  "version": "0.0.1",
+  "description": "Create and validate mildcn project configurations for PostgreSQL and Turso",
+  "license": "MIT",
+  "repository": "github:mildcn/mildcn",
+  "bin": { "mildcn": "bin/mildcn.js" },
+  "files": ["bin", "packages/project/index.js"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" }
+}

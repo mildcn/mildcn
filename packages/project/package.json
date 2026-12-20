@@ -1,0 +1,11 @@
+{
+  "name": "@mildcn/project",
+  "version": "0.0.1",
+  "description": "Create and validate mildcn project configurations",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mildcn/mildcn.git", "directory": "packages/project" },
+  "main": "index.js",
+  "files": ["index.js"],
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=18" }
+}
